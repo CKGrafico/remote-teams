@@ -54,6 +54,7 @@ Estimate the projects with the best experience with your teammates.
 | **[Pointing Poker](https://www.pointingpoker.com)** Application to use during your planning/pointing sessions to effectively communicate points for stories. |<img src="https://api.microlink.io?url=https%3A%2F%2Fpointingpoker.com&screenshot=true&meta=false&embed=screenshot.url" width="150"></img>|[🆓](#-tags-and-information)
 | **[Scrum Poker Online](https://scrumpoker-online.org)** Set up your planning poker in seconds, start estimating story points in scrum poker now. |<img src="https://api.microlink.io?url=https%3A%2F%2Fscrumpoker-online.org&screenshot=true&meta=false&embed=screenshot.url" width="150"></img>|[🆓](#-tags-and-information)
 | **[Scrumpy](https://scrumpypoker.com)** Online planning poker application for distributed agile teams with optional Jira/Confluence /Slack/GitHub/GitLab integration. |<img src="https://api.microlink.io?url=https%3A%2F%2Fscrumpypoker.com&screenshot=true&meta=false&embed=screenshot.url" width="150"></img>|[🆓](#-tags-and-information)
+| **[Teamtropolis](https://teamtropolis.com/)** Planning poker, retro, daily and 1:1 feedback in an isometric browser city for Scrum teams. | |[🆓](#-tags-and-information) |
 
 ### 💻 Pair programming
 
@@ -77,6 +78,7 @@ Allow the remote team, as a group, to evaluate its past working cycle.
 | **[Miro](https://miro.com/)** Collaborate with your remote team and get better at what you do with a simple, intuitive and beautiful toolThe online collaborative whiteboard platform to bring teams together, anytime, anywhere. |<img src="https://api.microlink.io?url=https%3A%2F%2Fmiro.com&screenshot=true&meta=false&embed=screenshot.url" width="150"></img>|[🆓💳](#-tags-and-information)
 | **[Mural](https://mural.co/)** Discover digital-first visual collaboration with MURAL. More than an online whiteboard, where everyone contributes equally and hard problems are solved faster. |<img src="https://api.microlink.io?url=https%3A%2F%2Fmural.co&screenshot=true&meta=false&embed=screenshot.url" width="150"></img>|[🆓💳](#-tags-and-information)
 | **[Retrium](https://retrium.com/)** Enables agile teams to have effective conversations, discover new insights, and generate action plans. |<img src="https://api.microlink.io?url=https%3A%2F%2Fretrium.com&screenshot=true&meta=false&embed=screenshot.url" width="150"></img>|[💳](#-tags-and-information)
+| **[Teamtropolis](https://teamtropolis.com/)** Guided retrospectives with kudos, sticky notes, voting, actions and ROTI inside an isometric browser world for Scrum teams. | |[🆓](#-tags-and-information) |
 
 ### 🏂 Team Building
 
@@ -89,6 +91,7 @@ Improve your team interactions and communication with something fun.
 | **[Gartic](https://gartic.io/)** Draw, guess, win! |<img src="https://api.microlink.io?url=https%3A%2F%2Fgartic.io&screenshot=true&meta=false&embed=screenshot.url" width="150"></img>|[🆓](#-tags-and-information)
 | **[Kahoot](https://kahoot.com)** Make learning awesome! Delivers engaging learning to billions. |<img src="https://api.microlink.io?url=https%3A%2F%2Fkahoot.com&screenshot=true&meta=false&embed=screenshot.url" width="150"></img>|[🆓](#-tags-and-information)
 | **[Among Us Team building guide](https://www.bulb.digital/blog/the-ultimate-guide-to-playing-among-us-as-a-team-building-or-breaking-exercise)** Blog post by Mitch Herrema about how to play Among Us to improve your team building. |<img src="https://api.microlink.io?url=https%3A%2F%2Fbulb.digital/blog/the-ultimate-guide-to-playing-among-us-as-a-team-building-or-breaking-exercise&screenshot=true&meta=false&embed=screenshot.url" width="150"></img>|[✍](#-tags-and-information)
+| **[Teamtropolis](https://teamtropolis.com/)** Cozy isometric browser city for Scrum teams: retro, daily, planning poker, 1:1 feedback and games with avatars. | |[🆓](#-tags-and-information) |
 
 ### 🔮 Remote Jobs
 
